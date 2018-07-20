@@ -1,0 +1,3 @@
+The Simulator is a tool built into Kallisti to create and simulate machines without the need to open an external game engine. Due to its lightweightness and simplicity, it's suitable for quick iteration and debugging.
+
+To start the simulator, launch the `org.terasology.kallisti.simulator.Main` class, with the only argument being the path to a .JSON file. Example .JSON files are available in the repository, and should be fairly self-explanatory.
